@@ -1,5 +1,5 @@
 name: smart_media_processor
-description: "A new Flutter plugin project."
+description: "A Flutter plugin to generate video thumbnails using native Android (Kotlin) and iOS (Swift) for high performance."
 version: 0.0.1
 homepage: https://github.com/RAKESHDAS1997/SmartMedia_Processor
 repository: https://github.com/RAKESHDAS1997/SmartMedia_Processor
